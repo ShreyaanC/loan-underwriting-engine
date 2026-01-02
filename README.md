@@ -36,29 +36,20 @@ The engine uses a weighted scoring model defined in `app.py`:
     * **Score 60-80:** Approved (Medium Risk @ 13.5% ROI)
     * **Score < 60:** Rejected
 
-## 🚀 Installation & Setup
 
-1.  **Clone the repository:**
-    ```bash
-    git clone [https://github.com/YourUsername/loan-underwriting-engine.git](https://github.com/YourUsername/loan-underwriting-engine.git)
-    cd loan-underwriting-engine
-    ```
-
-2.  **Install dependencies:**
+ **Install dependencies:**
     ```bash
     pip install flask
     ```
 
-3.  **Run the Application:**
+  **Run the Application:**
     ```bash
     python app.py
     ```
 
-4.  **Open in Browser:**
+  **Open in Browser:**
     Visit `http://127.0.0.1:5000/`
 
-## 📸 Screenshots
-*(Add your screenshots here: Dashboard, Result Page, Sanction Letter)*
 
 ## 👤 Author
 **Shreyaan Chauhan**
